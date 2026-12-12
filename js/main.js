@@ -43,6 +43,22 @@ $(document).ready(function () {
     },
   });
 
+  // Isotope measures items at DOM ready, before images have loaded,
+  // so re-layout whenever an image finishes loading to avoid overlaps.
+  var relayoutTimer;
+  function scheduleRelayout() {
+    clearTimeout(relayoutTimer);
+    relayoutTimer = setTimeout(function () {
+      $grid.isotope("layout");
+    }, 50);
+  }
+  $grid.find("img").each(function () {
+    if (!this.complete) {
+      $(this).one("load error", scheduleRelayout);
+    }
+  });
+  $(window).on("load", scheduleRelayout);
+
   var initShow = 8;
   var counter = initShow;
   var iso = $grid.data("isotope");
