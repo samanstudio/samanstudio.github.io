@@ -1315,3 +1315,28 @@ body[data-page-key="home"] .home-filters {
   object-fit: cover;
 }
 
+/* About: left-aligned, justified bio */
+.about {
+  text-align: left;
+}
+
+.about p.about-bio {
+  margin: 0;
+  max-width: none;
+  text-align: justify;
+  text-justify: inter-word;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  line-height: 1.75;
+}
+
+.about .img-fluid {
+  width: min(300px, 100%);
+  height: auto;
+  aspect-ratio: 1;
+}
+
+.about #contact p {
+  margin: 0 0 6px;
+  max-width: none;
+}
