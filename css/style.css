@@ -59,7 +59,8 @@ body {
   font-family: "Lato", sans-serif;
   background-color: transparent;
   color: #1f1f1f;
-  overflow-x: hidden;
+  /* "clip" (unlike "hidden") doesn't turn body into a second scroll container */
+  overflow-x: clip;
 }
 
 button {

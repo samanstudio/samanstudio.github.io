@@ -83,7 +83,12 @@ $(document).ready(function () {
   loadMore(initShow);
 
   function loadMore(toShow) {
-    $grid.find(".hidden").removeClass("hidden");
+    // Only un-hide tiles in the current filter; un-hiding filtered-out tiles
+    // leaves invisible tiles at stale positions that make the page too tall.
+    var filteredElems = iso.filteredItems.map(function (item) {
+      return item.element;
+    });
+    $(filteredElems).removeClass("hidden");
 
     var hiddenElems = iso.filteredItems
       .slice(toShow, iso.filteredItems.length)
