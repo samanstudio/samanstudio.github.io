@@ -1319,3 +1319,11 @@ nav .nav-item.nav-about::after {
 body[data-page-key="home"] .home-filters {
   justify-content: flex-start;
 }
+
+/* Concept Art: wide 16:9 tiles */
+.portfolio .gallery .wide .gallery__item .gallery__img {
+  aspect-ratio: 16 / 9;
+  height: auto;
+  object-fit: cover;
+}
+

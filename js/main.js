@@ -41,6 +41,13 @@ $(document).ready(function () {
     masonry: {
       columnWidth: ".all",
     },
+    // Tiles marked "featured" come first, so they fill the first rows before "Show more".
+    getSortData: {
+      featured: function (elem) {
+        return elem.classList.contains("featured") ? 0 : 1;
+      },
+    },
+    sortBy: ["featured", "original-order"],
   });
 
   // Isotope measures items at DOM ready, before images have loaded,
