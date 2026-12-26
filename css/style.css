@@ -186,19 +186,8 @@ header .hero-img {
   height: 100vh;
   overflow: hidden;
   scroll-snap-align: start;
-  /*background-image: url("../img/giphy.gif");
-  background-position: center;
-  background-size: cover;
-  background-attachment: fixed;
-  z-index: 0;*/
 }
 
-header .hero-img.no-video-hero {
-  background-image: url("../img/hero.jpg");
-  background-position: center;
-  background-size: cover;
-  background-attachment: fixed;
-}
 
 .page-banner {
   position: relative;
@@ -549,7 +538,6 @@ body[data-page-key="home"] .portfolio .gallery {
 .commissions {
   color: white;
   background-color: rgb(0, 0, 0);
-  background-image: url("../img/giphy2.gif");
   background-position: center;
   background-attachment: fixed;
   background-size: 100% 100%;
