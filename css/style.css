@@ -1303,3 +1303,19 @@ footer {
     scroll-behavior: auto;
   }
 }
+
+/* Single "About & Contact" link in the navigation */
+nav .nav-item.nav-about {
+  padding: 8px 0;
+}
+
+nav .nav-item.nav-about::after {
+  left: 0;
+  right: 0;
+  width: auto;
+}
+
+/* Home filter buttons sit left-aligned with the grid */
+body[data-page-key="home"] .home-filters {
+  justify-content: flex-start;
+}
